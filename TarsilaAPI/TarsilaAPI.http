@@ -1,0 +1,6 @@
+@TarsilaAPI_HostAddress = http://localhost:5130
+
+GET {{TarsilaAPI_HostAddress}}/tarsila/
+Accept: application/json
+
+###
